@@ -4,8 +4,8 @@
 #include <queue>
 
 void Enemy::SetTurnContext(const Map* map,
-                            const std::vector<std::unique_ptr<Enemy>>* ennemis,
-                            const Vector2* joueurPosition) {
+    const std::vector<std::unique_ptr<Enemy>>* ennemis,
+    const Vector2* joueurPosition) {
     map_ = map;
     ennemis_ = ennemis;
     joueurPosition_ = joueurPosition;
@@ -90,5 +90,5 @@ void Enemy::MoveTowardPlayer() {
     Vector2 prochaine = arrivee;
     while (precedent[prochaine.y][prochaine.x] != depart)
         prochaine = precedent[prochaine.y][prochaine.x];
-    Move(prochaine + Vector2{-depart.x, -depart.y});
+    Move(prochaine + Vector2{ -depart.x, -depart.y });
 }

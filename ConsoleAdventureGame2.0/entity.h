@@ -2,6 +2,9 @@
 // Classe mere commune aux personnages : position, vie, deplacement et representation.
 #pragma once
 #include "Vector2.h"
+#include <vector>
+
+class Map;
 
 class Entity {
 protected:
@@ -13,7 +16,8 @@ public:
     virtual ~Entity() = default;
     virtual char GetSymbole() const;
     virtual void Update(); // Un tour vide par defaut, remplacable par les ennemis.
-    virtual void Move(Vector2 direction);
+    virtual void Move(const Vector2& direction);
+    bool attack(Map& map, std::vector<Entity*>& entities);
     virtual void TakeDamage(int degats);
     bool IsAlive() const;
     Vector2 GetPosition() const;

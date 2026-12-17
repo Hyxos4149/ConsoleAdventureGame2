@@ -4,7 +4,7 @@
 #include <iostream>
 #include <sstream>
 namespace {
-const TileInfo infos[CELL_COUNT] = {{'.', true, false}, {'A', false, false}, {'~', false, true}, {'E', true, false}};
+    const TileInfo infos[CELL_COUNT] = { {'.', true, false}, {'A', false, false}, {'~', false, true}, {'E', true, false} };
 }
 const TileInfo& Map::GetTileInfo(E_CellType type) { return infos[static_cast<int>(type)]; }
 bool Map::LoadFromFile(const std::string& fichier, std::string& erreur) {

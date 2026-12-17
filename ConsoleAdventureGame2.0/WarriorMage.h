@@ -5,6 +5,6 @@
 class WarriorMage : public Warrior, public Mage {
 public:
     explicit WarriorMage(Vector2 depart);
-    WarriorMage(int x, int y) : WarriorMage(Vector2{x, y}) {}
+    WarriorMage(int x, int y) : WarriorMage(Vector2{ x, y }) {}
     char GetSymbole() const override;
 };
